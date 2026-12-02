@@ -225,6 +225,17 @@ Los datos de salud son **categoría especial** en el RGPD. Una herramienta así 
 
 Python · pandas · NumPy · Matplotlib · Seaborn · SciPy · scikit-learn · XGBoost · LightGBM · CatBoost · Streamlit · Jupyter
 
+## In short (English)
+
+**Radar Laboral** is a Machine Learning project that flags workers at higher risk of missing work for health reasons, so that support can be offered before a sick leave starts. It continues the EDA [Radiografía Laboral](https://github.com/Sheilalbgar/radiografia-laboral-eda).
+
+- **Data:** 2023 Spanish Health Survey microdata, 9,794 employed people and 41 variables, excluding variables that would leak the target.
+- **Modelling:** 8 supervised models compared with scikit-learn pipelines, 5-fold cross-validation and GridSearchCV. The final model is an **L1 logistic regression**: simpler and explainable, and within one point of CatBoost and LightGBM.
+- **Test results:** recall **0.69** (95% CI 0.65–0.74), precision **0.50** versus 0.26 by chance (binomial test p < 0.001), ROC AUC **0.79**. Reviewing 1 in 3 workers finds 7 in 10 of those who will be absent.
+- **Extra:** a model for long leaves (30+ days) and a K-Means + PCA segmentation into 3 profiles. The physical + mental health profile is 9% of the workforce and accounts for a third of all days of absence.
+- **Business case** for 1,000 workers, with explicit assumptions: ROI **5.2** using the model versus 1.6 intervening on everyone.
+- **Streamlit app** (1-minute demo in [`docs/demo_app.mp4`](docs/demo_app.mp4)) that stores no data. Health data is a special category under the GDPR, so the tool is meant only for voluntary, confidential support, never for selection or sanctions.
+
 ---
 
 **Sheila Albarrán García** · [LinkedIn](https://www.linkedin.com/in/sheila-albarr%C3%A1n-garc%C3%ADa-77a861345/) · [GitHub](https://github.com/Sheilalbgar)
