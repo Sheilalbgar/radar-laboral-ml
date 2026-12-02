@@ -8,6 +8,8 @@ Proyecto de Machine Learning que continúa mi EDA **[Radiografía Laboral](https
 
 ![App Radar Laboral](docs/img/app_radar_laboral.png)
 
+**[Ver vídeo de la demo de la app (1 min)](docs/demo_app.mp4)**
+
 ## Por qué este proyecto
 
 Elegí este tema porque conozco bien el problema: antes de dedicarme a los datos trabajé **16 años como terapeuta ocupacional en reincorporación laboral**, y sé que cuando una persona llega a la baja, volver es mucho más difícil que si se hubiera actuado antes. Las empresas suelen enterarse cuando la baja ya ha empezado: los datos permiten adelantarse.
@@ -155,6 +157,7 @@ radar-laboral-ml/
     ├── memoria.md                         memoria del proyecto
     ├── diccionario_variables.md           qué significa cada variable
     ├── metricas_test.csv                  métricas del modelo final con intervalos de confianza
+    ├── demo_app.mp4                       vídeo de la demo de la app (1 min)
     └── img/                               gráficos
 ```
 
@@ -199,6 +202,8 @@ python src/evaluation.py           # métricas en test con intervalos de confian
 ```bash
 streamlit run app_streamlit/app.py
 ```
+
+Si no puedes ejecutarla, en [`docs/demo_app.mp4`](docs/demo_app.mp4) hay un vídeo de 1 minuto con la demo.
 
 ## Uso responsable
 
