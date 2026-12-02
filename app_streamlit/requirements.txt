@@ -1,0 +1,6 @@
+# Lo necesario para ejecutar la app (los modelos guardados usan scikit-learn)
+streamlit>=1.40
+pandas>=2.2
+numpy>=2.0
+scipy>=1.13
+scikit-learn>=1.8
