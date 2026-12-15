@@ -179,7 +179,7 @@ radar-laboral-ml/
 
 ## Cómo ejecutarlo
 
-Con un **entorno virtual**, para no mezclar librerías con otros proyectos. Desde la carpeta del proyecto:
+Con un **entorno virtual**, para no mezclar librerías con otros proyectos. Probado con **Python 3.13**; `requirements.txt` fija las versiones exactas, porque los modelos guardados necesitan la misma versión de scikit-learn (1.9.1). Desde la carpeta del proyecto:
 
 ```bash
 python -m venv .venv
