@@ -5,6 +5,10 @@ Las uso en varios notebooks, por eso las tengo aquí y no repetidas.
 import numpy as np
 import pandas as pd
 from scipy.stats import chi2_contingency, iqr
+from sklearn.compose import ColumnTransformer
+from sklearn.impute import SimpleImputer
+from sklearn.pipeline import Pipeline
+from sklearn.preprocessing import FunctionTransformer, OneHotEncoder, StandardScaler
 
 
 # Nombres oficiales de la Encuesta de Salud (los mismos que uso en el EDA)
@@ -94,11 +98,6 @@ def crear_preprocesador(features):
     - horas_sentado: relleno con la mediana, logaritmo (log1p) y escalado.
     - Resto (binarias, ordinales y numéricas): relleno con la mediana y escalado.
     """
-    from sklearn.compose import ColumnTransformer
-    from sklearn.impute import SimpleImputer
-    from sklearn.pipeline import Pipeline
-    from sklearn.preprocessing import FunctionTransformer, OneHotEncoder, StandardScaler
-
     cat = [c for c in features if c in FEATURES_CAT]
     log = [c for c in features if c in FEATURES_LOG]
     num = [c for c in features if c not in cat and c not in log]
